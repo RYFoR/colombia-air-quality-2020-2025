@@ -1,24 +1,50 @@
 cff-version: 1.2.0
-message: "If you use this dataset template, please cite it as below."
-title: "RYFoR Dataset Template for FAIR and Reusable Scientific Data"
-version: "3.3.0"
-doi: "10.5281/zenodo.1234567"
-date-released: 2025-08-07
+type: dataset
+title: "Colombia Air Quality Monitoring Dataset (2020-2025)"
 
 authors:
   - family-names: "Rincon-Yanez"
     given-names: "Diego"
-    affiliation: "Trinity College Dublin"
+    affiliation: "WU Vienna University of Economics and Business; Universidad de Pamplona"
+    email: "diego.rincon@wu.ac.at"
     orcid: "https://orcid.org/0000-0002-8982-1678"
-    email: "rinconyanezd+ryfor@gmail.com"
+  - family-names: "Galvis Lozano"
+    given-names: "Angela Vanesa"
+    affiliation: "Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM"
+    email: "avgalvis@ideam.gov.co"
+    orcid: "https://orcid.org/0000-0002-4571-3421"
+  - family-names: "Leon Luque"
+    given-names: "Julio Cesar"
+    affiliation: "Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM"
+    orcid: "https://orcid.org/0000-0002-0634-2904"
+    email: "jcleonl@ideam.gov.co"
+  - family-names: "Hernández Hernández"
+    given-names: "Ana María"
+    affiliation: "Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM"
+    email: "amhernandez@ideam.gov.co"
+  - family-names: "Moreno Sánchez"
+    given-names: "Angela Viviana"
+    affiliation: "Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM"
+    email: "avmorenos@ideam.gov.co"
+    orcid: "https://orcid.org/0000-0001-8323-5283"
+  - family-names: "Quirama Aguilar"
+    given-names: "Diego Miguel"
+    affiliation: "Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM"
+    email: "dmquiramaa@ideam.gov.co"
+    orcid: "https://orcid.org/0000-0002-2355-6875"
 
 keywords:
-  - FAIR data
-  - dataset template
-  - research reproducibility
-  - open science
-  - metadata standards
+  - "air quality"
+  - "Colombia"
+  - "IDEAM"
+  - "environmental monitoring"
+  - "meteorological data"
+  - "time series"
+  
+url: "https://github.com/RYFoR/colombia-air-quality-2020-2025"
+repository-code: "https://github.com/RYFoR/colombia-air-quality-2020-2025"
+license: "CC-BY-4.0"
 
-repository-code: "https://github.com/ryfor/dataset-template"
-url: "https://github.com/RYFoR/dataset-template"
-license: "CCBY"
+
+
+

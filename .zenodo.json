@@ -1,29 +1,47 @@
 {
-  "title": "Generic Open Dataset Template",
+  "title": "Colombian National Air Quality Dataset (2020-2025)",
   "upload_type": "dataset",
-  "description": "This is a reusable dataset template designed for open scientific research following FAIR principles. It includes metadata, access descriptions, and documentation files for integration with open data catalogs and repositories.",
+  "description": "Open national-scale air quality time-series dataset for Colombia (2020-2025), developed in collaboration with IDEAM for scientific research and reproducible environmental analysis.",
   "creators": [
     {
-      "name": "Rincon-Yanez, Diego",
-      "affiliation": "Trinity College Dublin"
+      "name": "Rincon Yanez, Diego Alberto",
+      "affiliation": "WU Wien & Universidad de Pamplona",
+      "orcid": "https://orcid.org/0000-0002-8982-1678"
+    },
+    {
+      "name": "Galvis Lozano, Angela Vanesa",
+      "affiliation": "IDEAM",
+      "orcid": "https://orcid.org/0000-0002-4571-3421"
+    },
+    {
+      "name": "Leon Luque, Julio Cesar",
+      "affiliation": "IDEAM",
+      "orcid": "https://orcid.org/0000-0002-0634-2904"
+    },
+    {
+      "name": "Hernández Hernández, Ana María",
+      "affiliation": "IDEAM"
+    },
+    {
+      "name": "Moreno Sánchez, Angela Viviana",
+      "affiliation": "IDEAM",
+      "orcid": "https://orcid.org/0000-0001-8323-5283"
+    },
+    {
+      "name": "Quirama Aguilar, Diego Miguel",
+      "affiliation": "IDEAM",
+      "orcid": "https://orcid.org/0000-0002-2355-6875"
     }
   ],
   "keywords": [
-    "FAIR data",
-    "Open Science",
-    "Dataset template",
-    "Metadata",
-    "Semantic Web"
+    "air quality",
+    "Colombia",
+    "IDEAM",
+    "environmental monitoring",
+    "meteorological data",
+    "time series"
   ],
   "license": "CC-BY-4.0",
   "access_right": "open",
-  "related_identifiers": [
-    {
-      "identifier": "https://github.com/RYFoR/dataset-template",
-      "relation": "isSupplementTo",
-      "scheme": "url"
-    }
-  ],
-  "version": "3.3.0",
   "language": "eng"
 }
