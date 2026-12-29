@@ -73,7 +73,7 @@ Please cite both the dataset and the corresponding paper, the suggested BiBtex e
 
 ```bibtex
 @dataset{colombia_air_quality,
-  author = {Rincon-Yanez, Diego and Galvis Lozano, Angela Vanesa and Leon Luque, Julio Cesar and Hernández Hernández, Ana María and Moreno Sánchez, Angela Viviana and Quirama Aguilar, Diego Miguel},
+  author = {Rincon-Yanez, Diego and Galvis Lozano, Angela Vanesa and Leon Luque, Julio Cesar and Hernández Hernández, Ana María and Moreno Sánchez, Angela Viviana and Quirama Aguilar, Diego Miguel and Rangel-Navia, Heriberto},
   title  = {Colombia Air Quality Monitoring Dataset (2020–2025)},
   year   = {2026},
   url    = {https://github.com/RYFoR/colombia-air-quality-2020-2025}
