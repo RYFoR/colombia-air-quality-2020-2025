@@ -1,0 +1,5 @@
+# Optional exploration dependencies; core repository checks use the standard library.
+pandas>=2.2
+pyarrow>=20
+matplotlib>=3.8
+jupyterlab>=4

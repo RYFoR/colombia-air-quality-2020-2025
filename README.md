@@ -35,12 +35,17 @@ This GitHub repository contains **yearly samples, station and unit descriptors, 
 ``` text
 📦 colombia-air-quality-2020-2025/
 ├── data/
-│   └── sampled/                 # Six yearly illustrative CSV samples
-├── docs/                        # Dictionary, methods, quality, authors and provenance
-├── metadata/                    # Machine-readable metadata (DCAT, JSON-Schema, etc.)
-├── LICENSE
-├── CITATION.cff
-└── README.md
+│   ├── processed/           # Processed-data report and Hugging Face link
+│   ├── sampled/             # Six yearly illustrative CSV samples
+│   ├── stations_master.csv  # Station descriptors
+│   └── units_master.csv     # Unit names and symbols
+├── docs/                    # Dictionary, quality and provenance
+├── notebooks/               # Sample-only exploration and preparation examples
+├── metadata/                # Machine-readable metadata (DCAT, JSON-Schema, etc.)
+├── scripts/                 # Reproduction and usage scripts
+├── LICENSE                  # Dataset licensing and reuse terms
+├── CITATION.cff             # Dataset citation, authors and identifiers
+└── README.md                # Project overview, structure and getting started
 ```
 
 ---
